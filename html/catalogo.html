@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo | Aluminova</title>
+    <!-- Asegúrate de tener tu archivo de estilos base (style1.css) si existe -->
+    <!-- <link rel="stylesheet" href="../css/style1.css"> --> 
+    <link rel="stylesheet" href="../css/style1.css"> <!-- Estilos específicos del catálogo (que te proporcioné) -->
+</head>
+<body>
+
+    <header style="padding-top: 45px;">
+        <div class="menu-encima">
+        <div class="menu-izquierda">
+          <h1 class="logo-texto">ALUMINNOVA</h1>
+        </div>
+
+        <div class="menu-derecha">
+          <div class="enlaces-menu">
+            <a href="project1.html"><h1>inicio</h1></a>
+            <a href="catalogo.html"><h1>catalogo</h1></a>
+            <h1>app movil</h1>
+          </div>
+          <button class="boton-inicio-sesion">iniciar sesion</button>
+        </div>
+      </div>
+        
+        <h1 class="logo-titulo" style="color: white;">ALUMINOVA - Catálogo de Perfiles</h1>
+    </header>
+
+    <main class="contenedor-catalogo">
+
+        <!-- MENÚ DE FILTROS (LADO IZQUIERDO) -->
+        <!-- NOTA IMPORTANTE: Todos estos enlaces ahora apuntan a la página de catálogo (simulando un filtro) -->
+        <aside class="sidebar-filtros">
+            <h2>Líneas de Producto</h2>
+            <nav>
+                <ul class="lista-lineas">
+                    <!-- ENLACES CORREGIDOS: Apuntan a catalogo.php con el parámetro 'linea' para simular el filtro -->
+                    <li><a href="" class="active">PERFILES PARA VIDRIO TEMPLADO</a></li>
+                    <li><a href="catalogo1.html">PERFILES DE LINEA 35</a></li>
+                    <li><a href="catalogo2.html">PERFILES DE LINEA 32</a></li>
+                    <li><a href="catalogo3.html">PERFILES DE LINEA 25</a></li>
+                    <li><a href="catalogo4.html">PERFILES DE LINEA 20</a></li>
+                    <li><a href="catalogo5.html">ANGULARES</a></li>
+                    <li><a href="catalogo6.html">TUBOS</a></li>
+                    <li><a href="catalogo7.html">CUARTO RONDON</a></li>
+                    <li><a href="catalogo8.html">PERFILES VARIOS</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- RESULTADOS DEL CATÁLOGO (LADO DERECHO) -->
+        <section class="seccion-productos">
+            <!-- Este título es estático, en PHP sería dinámico -->
+            <h2 class="titulo-seccion">PERFILES PARA VIDRIO TEMPLADO</h2>
+            
+            <div class="grid-productos">
+                
+                <!-- 1. TAPA SUPERIOR (7312) -->
+                <div class="tarjeta-producto">
+                    <div class="tarjeta-img-contenedor">
+                        <img src="../imagenes/esquema-7312.jpg" 
+                             onerror="this.onerror=null; this.src='https://placehold.co/200x200/cccccc/333333?text=7312';"
+                             alt="Esquema Tapa Superior 7312"
+                             class="imagen-esquema">
+                    </div>
+                    <div class="tarjeta-info">
+                        <h3 class="nombre-producto">TAPA SUPERIOR</h3>
+                        <p class="codigo-producto">Código: **7312**</p>
+                        <p class="precio-producto">Bs. 95.50</p>
+                        <a href="detalle_producto.php?id=7312" class="btn-ver-detalle">
+                            Ver Ficha Técnica
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 2. RIEL SUPERIOR (7313) -->
+                <div class="tarjeta-producto">
+                    <div class="tarjeta-img-contenedor">
+                        <img src="../imagenes/esquema-7313.jpg" 
+                             onerror="this.onerror=null; this.src='https://placehold.co/200x200/cccccc/333333?text=7313';"
+                             alt="Esquema Riel Superior 7313"
+                             class="imagen-esquema">
+                    </div>
+                    <div class="tarjeta-info">
+                        <h3 class="nombre-producto">RIEL SUPERIOR</h3>
+                        <p class="codigo-producto">Código: **7313**</p>
+                        <p class="precio-producto">Bs. 120.00</p>
+                        <a href="detalle_producto.php?id=7313" class="btn-ver-detalle">
+                            Ver Ficha Técnica
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 3. RIEL INFERIOR (7314) -->
+                <div class="tarjeta-producto">
+                    <div class="tarjeta-img-contenedor">
+                        <img src="../imagenes/esquema-7314.jpg" 
+                             onerror="this.onerror=null; this.src='https://placehold.co/200x200/cccccc/333333?text=7314';"
+                             alt="Esquema Riel Inferior 7314"
+                             class="imagen-esquema">
+                    </div>
+                    <div class="tarjeta-info">
+                        <h3 class="nombre-producto">RIEL INFERIOR</h3>
+                        <p class="codigo-producto">Código: **7314**</p>
+                        <p class="precio-producto">Bs. 110.00</p>
+                        <a href="detalle_producto.php?id=7314" class="btn-ver-detalle">
+                            Ver Ficha Técnica
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- 4. VEDRAPRE "U" (VU) -->
+                <div class="tarjeta-producto">
+                    <div class="tarjeta-img-contenedor">
+                        <img src="../imagenes/esquema-VU.jpg" 
+                             onerror="this.onerror=null; this.src='https://placehold.co/200x200/cccccc/333333?text=VU';"
+                             alt="Esquema Vedrapre U"
+                             class="imagen-esquema">
+                    </div>
+                    <div class="tarjeta-info">
+                        <h3 class="nombre-producto">VEDRAPRE "U"</h3>
+                        <p class="codigo-producto">Código: **VU**</p>
+                        <p class="precio-producto">Bs. 85.00</p>
+                        <a href="detalle_producto.php?id=VU" class="btn-ver-detalle">
+                            Ver Ficha Técnica
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 5. VEDRAPRE "H" (VM) -->
+                <div class="tarjeta-producto">
+                    <div class="tarjeta-img-contenedor">
+                        <img src="../imagenes/esquema-VM.jpg" 
+                             onerror="this.onerror=null; this.src='https://placehold.co/200x200/cccccc/333333?text=VM';"
+                             alt="Esquema Vedrapre H"
+                             class="imagen-esquema">
+                    </div>
+                    <div class="tarjeta-info">
+                        <h3 class="nombre-producto">VEDRAPRE "H"</h3>
+                        <p class="codigo-producto">Código: **VM**</p>
+                        <p class="precio-producto">Bs. 90.00</p>
+                        <a href="detalle_producto.php?id=VM" class="btn-ver-detalle">
+                            Ver Ficha Técnica
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 6. TAPA TRILLO (TT) -->
+                <div class="tarjeta-producto">
+                    <div class="tarjeta-img-contenedor">
+                        <img src="../imagenes/esquema-TT.jpg" 
+                             onerror="this.onerror=null; this.src='https://placehold.co/200x200/cccccc/333333?text=TT';"
+                             alt="Esquema Tapa Trillo"
+                             class="imagen-esquema">
+                    </div>
+                    <div class="tarjeta-info">
+                        <h3 class="nombre-producto">TAPA TRILLO</h3>
+                        <p class="codigo-producto">Código: **TT**</p>
+                        <p class="precio-producto">Bs. 50.00</p>
+                        <a href="detalle_producto.php?id=TT" class="btn-ver-detalle">
+                            Ver Ficha Técnica
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- NOTA: Aquí irían las tarjetas para otras líneas si estuviera usando PHP/DB -->
+
+            </div>
+        </section>
+
+    </main>
+    
+    <footer>
+        <!-- Pie de página aquí -->
+    </footer>
+</body>
+</html>

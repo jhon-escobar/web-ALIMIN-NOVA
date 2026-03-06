@@ -1,0 +1,677 @@
+/* REINICIO */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #000;
+    color: #fff;
+}
+
+/* === 1. SECCIÓN DE VIDEO/CABECERA (HEADER) === */
+.seccion-video {
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+
+.video-background-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -3;
+}
+
+.video-background-container video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* === 2. MENÚ SOBRE EL VIDEO (MODIFICADO) === */
+.menu-encima {
+    position: absolute;
+    top: 30px;
+    width: 90%;
+    max-width: 1400px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1;
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-texto {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: white;
+    margin: 0;
+}
+
+.menu-derecha {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.enlaces-menu {
+  display: flex;
+  gap: 20px;
+  
+}
+.catalogo{
+    text-decoration: none;
+}
+
+.enlaces-menu h1 {
+  margin: 0;
+  color: white;
+  font-size: 1em;
+  cursor: pointer;
+}
+
+.boton-inicio-sesion {
+  background-color: transparent;
+  border: 2px solid white;
+  color: white;
+  padding: 8px 20px;
+  font-size: 1em;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.boton-inicio-sesion:hover {
+  background-color: white;
+  color: black;
+}
+
+
+/* === 3. SECCIÓN DE CONTENIDO ESTATICO === */
+.seccion-contenido {
+    padding: 80px 50px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.seccion-contenido .hero-titulo h1 {
+    font-size: 3em;
+    justify-content: left;
+}
+
+/* === ESTILOS DEL CONTENEDOR DE SERVICIOS === */
+.servicios-grid {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px 60px;
+}
+
+/* === ESTILOS DE CADA BLOQUE INDIVIDUAL === */
+.servicio {
+    text-align: left;
+    padding: 20px;
+}
+
+.servicio h2 {
+    font-size: 1.3em;
+    font-weight: 700;
+    margin-bottom: 10px;
+    margin-top: 0;
+    color: #ffffff;
+}
+
+.servicio p {
+    font-size: 0.95em;
+    line-height: 1.6;
+    color: #cccccc;
+    margin: 0;
+}
+
+/* === SECCIÓN HISTORIA (IMAGEN Y TEXTO) === */
+.seccion-historia {
+    display: flex;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 100px;
+    min-height: 500px;
+}
+
+.historia-imagen {
+    flex: 1;
+    background-image: url('../imagenes/stack-stainless-steel-rods-container-600nw-2375916847.webp');
+    background-size: cover;
+    background-position: center;
+    height: auto;
+    min-height: 500px;
+    width: 50%;
+}
+
+.historia-contenido {
+    flex: 1;
+    padding-left: 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 50%;
+}
+
+.subtitulo-historia {
+    color: #a0a0a0;
+    font-size: 0.9em;
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+}
+
+.historia-contenido h2 {
+    font-size: 2.5em;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.texto-principal {
+    font-size: 1em;
+    line-height: 1.6;
+    color: #cccccc;
+    margin-bottom: 20px;
+}
+
+/* === ESTILOS DEL BOTÓN === */
+.boton-contacto {
+    background-color: #ffffff;
+    color: #000000;
+    text-decoration: none;
+    padding: 12px 25px;
+    font-size: 1em;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    align-self: flex-start;
+    transition: background-color 0.3s;
+}
+
+.boton-contacto:hover {
+    background-color: #e0e0e0;
+}
+
+/* === ESTILOS PARA LA ANIMACIÓN DE APARICIÓN === */
+.animar-scroll {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.animar-scroll.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* === ESTILOS PARA EL FOOTER === */
+.footer {
+    background-color: #181818;
+    color: #fff;
+    padding: 60px 20px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 40px;
+}
+
+.footer-column h3 {
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-column ul li {
+    margin-bottom: 10px;
+}
+
+.footer-column a {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 0.9em;
+    transition: color 0.3s;
+}
+
+.footer-column a:hover {
+    color: #fff;
+}
+
+/* === NUEVA SECCIÓN DE HISTORIA INVERTIDA === */
+.seccion-historia-invertida {
+    display: flex; 
+    flex-direction: row;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 100px;
+    min-height: 500px; 
+}
+
+.historia-imagen-invertida {
+    flex: 1;
+    height: auto;
+    min-height: 500px;
+    background-image: url('../imagenes/aluminium-profile-factory-industry-machine-600nw-2411235049.webp');
+    background-size: cover;
+    background-position: center;
+    width: 50%;
+}
+
+.seccion-historia-invertida .historia-contenido {
+    flex: 1;
+    padding-left: 0;
+    padding-right: 80px;
+    width: 50%;
+}
+
+/* === ESTILOS PARA EL MODAL DE INICIO DE SESIÓN === */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7); /* Fondo oscuro semitransparente */
+    display: none; /* Oculto por defecto */
+    justify-content: center;
+    align-items: center;
+    z-index: 1000; /* Asegura que esté por encima de todo */
+}
+
+.modal-contenido {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 450px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.modal-contenido h2, .modal-contenido p {
+    color: #000;
+    margin-bottom: 20px;
+}
+
+.modal-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.modal-logo img {
+    height: 30px;
+    margin-right: 10px;
+}
+
+.modal-logo h1 {
+    font-size: 2em;
+    color: #000;
+    margin: 0;
+}
+
+.formulario-login input {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.boton-conexion {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: #007bff;
+    color: #fff;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.boton-conexion:hover {
+    background-color: #0056b3;
+}
+
+.modal-separador {
+    margin: 20px 0;
+    position: relative;
+}
+
+.modal-separador p {
+    font-size: 0.9em;
+    color: #888;
+    background-color: #fff;
+    padding: 0 10px;
+    display: inline-block;
+    position: relative;
+    z-index: 1;
+}
+
+.modal-separador::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    background-color: #ccc;
+    z-index: 0;
+}
+
+.boton-social {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #fff;
+    color: #000;
+    font-size: 1.1em;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.boton-social img {
+    height: 20px;
+    margin-right: 10px;
+}
+
+.modal-enlaces {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.modal-enlaces a {
+    color: #007bff;
+    text-decoration: none;
+    font-size: 0.9em;
+}
+
+.modal-enlaces a:hover {
+    text-decoration: underline;
+}
+
+.enlace-registro {
+    font-weight: bold;
+}
+
+/* Estilos para los campos de entrada en el modal */
+.modal-contenido input {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px; /* Esto agrega espacio vertical entre los campos */
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+/* ---------------------------------
+   Estilos Generales del Catálogo
+   --------------------------------- */
+.logo-titulo {
+    text-align: center;
+    padding: 20px 0;
+    color: #333;
+    font-size: 2.5em;
+    font-weight: 300;
+}
+
+.contenedor-catalogo {
+    display: flex;
+    max-width: 1400px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+.titulo-seccion {
+    color: #8b4513; /* Marrón de la marca */
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+    font-size: 1.8em;
+}
+
+/* ---------------------------------
+   Sidebar de Filtros (Menú Izquierdo)
+   --------------------------------- */
+.sidebar-filtros {
+    width: 280px;
+    min-width: 250px;
+    padding: 20px;
+    background-color: #f8f8f8;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    height: fit-content;
+    /* Ajuste para que se vea bien en diseño de escritorio */
+    position: sticky; 
+    top: 20px; 
+}
+
+.sidebar-filtros h2 {
+    font-size: 1.4em;
+    color: #444;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 8px;
+}
+
+.lista-lineas {
+    list-style: none;
+    padding: 0;
+}
+
+.lista-lineas a {
+    display: block;
+    padding: 10px 15px;
+    text-decoration: none;
+    color: #333;
+    background-color: #fff;
+    border-radius: 5px;
+    margin-bottom: 5px;
+    transition: background-color 0.2s, color 0.2s, transform 0.1s;
+    font-weight: 500;
+}
+
+.lista-lineas a:hover {
+    background-color: #e0e0e0;
+    transform: translateX(3px);
+}
+
+.lista-lineas a.active {
+    background-color: #8b4513; /* Marrón activo */
+    color: white;
+    font-weight: bold;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* ---------------------------------
+   Grid de Productos (Contenido Principal)
+   --------------------------------- */
+.seccion-productos {
+    flex-grow: 1;
+    padding-left: 40px;
+}
+
+.grid-productos {
+    display: grid;
+    /* 3 columnas en escritorio, adaptable. Mínimo de 280px por columna */
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); 
+    gap: 30px;
+}
+
+.tarjeta-producto {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    background-color: #fff;
+    display: flex; /* Para mejor organización interna */
+    flex-direction: column;
+}
+
+.tarjeta-producto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.tarjeta-img-contenedor {
+    background-color: #f9f9f9;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px; /* Altura fija para la imagen del esquema */
+}
+
+.imagen-esquema {
+    max-height: 100%;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+.tarjeta-info {
+    padding: 15px;
+    flex-grow: 1; /* Permite que la info crezca y el botón quede abajo */
+    display: flex;
+    flex-direction: column;
+}
+
+.nombre-producto {
+    font-size: 1.2em;
+    color: #333;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.codigo-producto {
+    font-weight: bold;
+    color: #8b4513; /* Marrón */
+    margin-bottom: 5px;
+}
+
+.dimensiones-producto {
+    color: #666;
+    font-size: 0.9em;
+    margin-bottom: 10px;
+}
+
+.precio-producto {
+    font-size: 1.5em;
+    color: #28a745; /* Verde para el precio */
+    font-weight: 700;
+    margin-top: 10px;
+    margin-bottom: 15px; /* Espacio antes del botón */
+}
+
+.btn-ver-detalle {
+    display: block;
+    text-align: center;
+    padding: 10px;
+    background-color: #007bff; /* Azul para el botón de detalle */
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: auto; /* Empuja el botón al fondo de la tarjeta */
+    transition: background-color 0.2s;
+}
+
+.btn-ver-detalle:hover {
+    background-color: #0056b3;
+}
+
+.mensaje-vacio {
+    grid-column: 1 / -1; /* Ocupa todo el ancho del grid */
+    text-align: center;
+    padding: 50px;
+    color: #888;
+    font-size: 1.2em;
+}
+
+/* ---------------------------------
+   Responsivo para Móviles
+   --------------------------------- */
+@media (max-width: 768px) {
+    .contenedor-catalogo {
+        flex-direction: column; /* Apila sidebar y productos */
+        padding: 10px;
+    }
+    
+    .logo-titulo {
+        font-size: 1.8em;
+
+    
+    }
+
+
+    .sidebar-filtros {
+        position: static; /* Desactiva sticky en móvil */
+        width: 100%;
+        min-width: auto;
+        margin-bottom: 20px;
+    }
+
+    .sidebar-filtros h2 {
+        text-align: center;
+    }
+
+    /* Hace que los filtros sean una fila deslizable en móvil */
+    .lista-lineas {
+        display: flex;
+        flex-wrap: nowrap; /* Evita el salto de línea */
+        overflow-x: scroll; /* Permite desplazamiento horizontal */
+        padding-bottom: 10px;
+        -webkit-overflow-scrolling: touch; /* Suavidad en iOS */
+        scrollbar-width: none; /* Oculta la barra de desplazamiento en Firefox */
+    }
+
+    .lista-lineas::-webkit-scrollbar {
+        display: none; /* Oculta la barra de desplazamiento en Chrome/Safari */
+    }
+
+    .lista-lineas li {
+        flex-shrink: 0; /* No permite que los elementos se encojan */
+        margin: 0 5px;
+    }
+
+    .lista-lineas a {
+        min-width: 150px; /* Ancho mínimo para el botón */
+        white-space: nowrap; /* Evita que el texto se rompa */
+        text-align: center;
+    }
+
+    .seccion-productos {
+        padding-left: 0;
+    }
+
+    .titulo-seccion {
+        text-align: center;
+    }
+
+    .grid-productos {
+        grid-template-columns: 1fr; /* Una sola columna en móvil */
+    }
+}
